@@ -1,3 +1,490 @@
+/********************************************
+
+Tartuffo
+
+**********************************************/
+@font-face {
+  font-family: "Tartuffo";
+  font-weight: 200;
+  font-style: normal;
+  src: url("../../assets/fonts/tartuffo-font-family/Tartuffo_Trial-Thin.otf");
+}
+@font-face {
+  font-family: "Tartuffo";
+  font-weight: 200;
+  font-style: italic;
+  src: url("../../assets/fonts/tartuffo-font-family/Tartuffo_Trial-ThinItalic.otf");
+}
+@font-face {
+  font-family: "Tartuffo";
+  font-weight: 300;
+  font-style: normal;
+  src: url("../../assets/fonts/tartuffo-font-family/Tartuffo_Trial-Thin.otf");
+}
+@font-face {
+  font-family: "Tartuffo";
+  font-weight: 300;
+  font-style: italic;
+  src: url("../../assets/fonts/tartuffo-font-family/Tartuffo_Trial-Thin.otf");
+}
+@font-face {
+  font-family: "Tartuffo";
+  font-weight: 400;
+  font-style: normal;
+  src: url("../../assets/fonts/tartuffo-font-family/Tartuffo_Trial-Regular.otf");
+}
+@font-face {
+  font-family: "Tartuffo";
+  font-weight: 400;
+  font-style: italic;
+  src: url("../../assets/fonts/tartuffo-font-family/Tartuffo_Trial-RegularItalic.otf");
+}
+@font-face {
+  font-family: "Tartuffo";
+  font-weight: 500;
+  font-style: normal;
+  src: url("../../assets/fonts/tartuffo-font-family/Tartuffo_Trial-Medium.otf");
+}
+@font-face {
+  font-family: "Tartuffo";
+  font-weight: 500;
+  font-style: italic;
+  src: url("../../assets/fonts/tartuffo-font-family/Tartuffo_Trial-MediumItalic.otf");
+}
+@font-face {
+  font-family: "Tartuffo";
+  font-weight: 700;
+  font-style: normal;
+  src: url("../../assets/fonts/tartuffo-font-family/Tartuffo_Trial-Bold.otf");
+}
+@font-face {
+  font-family: "Tartuffo";
+  font-weight: 700;
+  font-style: italic;
+  src: url("../../assets/fonts/tartuffo-font-family/Tartuffo_Trial-BoldItalic.otf");
+}
+/********************************************
+
+GUSTAVO
+
+**********************************************/
+@font-face {
+  font-family: "Gustavo";
+  font-weight: 200;
+  font-style: normal;
+  src: url("../../assets/fonts/gustavo-font-family/Gustavo_trial-Thin.otf");
+}
+@font-face {
+  font-family: "Gustavo";
+  font-weight: 200;
+  font-style: italic;
+  src: url("../../assets/fonts/gustavo-font-family/Gustavo_trial-ThinItalic.otf");
+}
+@font-face {
+  font-family: "Gustavo";
+  font-weight: 300;
+  font-style: normal;
+  src: url("../../assets/fonts/gustavo-font-family/Gustavo_trial-Light.otf");
+}
+@font-face {
+  font-family: "Gustavo";
+  font-weight: 300;
+  font-style: italic;
+  src: url("../../assets/fonts/gustavo-font-family/Gustavo_trial-LightItalic.otf");
+}
+@font-face {
+  font-family: "Gustavo";
+  font-weight: 400;
+  font-style: normal;
+  src: url("../../assets/fonts/gustavo-font-family/Gustavo_trial-Regular.otf");
+}
+@font-face {
+  font-family: "Gustavo";
+  font-weight: 400;
+  font-style: italic;
+  src: url("../../assets/fonts/gustavo-font-family/Gustavo_trial-RegularItalic.otf");
+}
+@font-face {
+  font-family: "Gustavo";
+  font-weight: 500;
+  font-style: normal;
+  src: url("../../assets/fonts/gustavo-font-family/Gustavo_trial-Medium.otf");
+}
+@font-face {
+  font-family: "Gustavo";
+  font-weight: 500;
+  font-style: italic;
+  src: url("../../assets/fonts/gustavo-font-family/Gustavo_trial-MediumItalic.otf");
+}
+@font-face {
+  font-family: "Gustavo";
+  font-weight: 700;
+  font-style: normal;
+  src: url("../../assets/fonts/gustavo-font-family/Gustavo_trial-Bold.otf");
+}
+@font-face {
+  font-family: "Gustavo";
+  font-weight: 700;
+  font-style: italic;
+  src: url("../../assets/fonts/gustavo-font-family/Gustavo_trial-BoldItalic.otf");
+}
 *, *::before, *::after {
+  margin: 0;
+  padding: 0;
   box-sizing: border-box;
+}
+
+img, video, picture, svg {
+  max-width: 100%;
+}
+
+input, textarea, button, select {
+  font: inherit;
+}
+
+body {
+  font-family: "Gustavo", "Arial", "Times New Roman";
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Tartuffo";
+  font-weight: 400;
+  font-size: 2rem;
+  color: #5D4043;
+  line-height: 0.9;
+}
+
+h2, h3, h4, h5, h6 {
+  color: #30171B;
+}
+
+p, a {
+  font-weight: 400;
+  font-size: 0.9375rem;
+  color: #816A6C;
+  line-height: 1.7;
+}
+
+a {
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.9375rem;
+}
+
+button {
+  border: none;
+  background: none;
+}
+
+.primary-button {
+  font-weight: 500;
+  font-size: 0.9375rem;
+  color: #FAF6F3;
+  line-height: 1;
+  background-color: #5D4043;
+  align-content: center;
+  padding: 1em 1.5em;
+  transition: background 0.3s ease;
+}
+.primary-button:hover {
+  background-color: #291618;
+}
+
+.header-logo {
+  height: 2rem;
+  width: 2rem;
+}
+
+.logo-as-text {
+  width: min(100%, 11.8125rem);
+  aspect-ratio: 9;
+  display: block;
+  margin: auto;
+}
+
+.awesome-grid-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: auto;
+  gap: 1em;
+}
+@media (min-width: 48rem) {
+  .awesome-grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, auto);
+    gap: 1em;
+  }
+  .awesome-grid-container .grid-item-1 {
+    grid-area: 1/1/3/1;
+  }
+  .awesome-grid-container .grid-item-2 {
+    grid-area: 1/2/1/4;
+  }
+  .awesome-grid-container .grid-item-3 {
+    grid-area: 2/2;
+  }
+  .awesome-grid-container .grid-item-4 {
+    grid-area: 2/3;
+  }
+  .awesome-grid-container .grid-item-5 {
+    grid-area: 3/1/3/3;
+  }
+  .awesome-grid-container .grid-item-6 {
+    grid-area: 3/3;
+  }
+}
+
+.awesome-grid-item {
+  border: solid 1px rgba(255, 255, 255, 0.5019607843);
+  border-radius: 0.5em;
+}
+
+.awesome-grid-heading {
+  font-weight: 400;
+  font-size: 2rem;
+  color: #5D4043;
+  line-height: 1;
+}
+
+.awesome-grid-text {
+  font-weight: 400;
+  font-size: 0.875rem;
+  color: #816A6C;
+  line-height: 1;
+}
+
+.grid-item-1 {
+  background: linear-gradient(to bottom, white 25%, #EFF1FD 75%);
+}
+
+.grid-item-3 {
+  background-color: #EFF1FD;
+}
+
+.grid-item-4 {
+  background: linear-gradient(to bottom, white 25%, #EBE0D8 75%);
+}
+
+.grid-item-5 {
+  background: #EFF2FD;
+}
+
+.grid-item-6 {
+  background-color: #EBE0D8;
+}
+
+.pod-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: auto;
+  gap: 1rem;
+  place-items: center;
+}
+
+.pod-image {
+  transition: transform 0.1s ease-out;
+}
+.pod-image:hover {
+  transform: translateY(-1.875rem);
+}
+
+.pivoting-image {
+  transform: rotate(15deg);
+  transition: transform 1s ease;
+}
+.pivoting-image:hover {
+  transform: rotate(45deg);
+}
+
+.client-picture {
+  width: 11rem;
+  aspect-ratio: 1;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 50%;
+}
+
+.client-name {
+  font-family: "Tartuffo";
+  font-weight: 400;
+  font-size: 1.25rem;
+  color: #30171B;
+  line-height: 0.9;
+}
+
+.client-profession {
+  font-family: "Gustavo";
+  font-weight: 500;
+  font-size: 0.875rem;
+  color: #30171B;
+  line-height: 1;
+}
+.client-profession .social-icon {
+  width: 1.1428571429em;
+}
+
+.pack-option-button {
+  color: #5D4043;
+  border: solid 1px #5D4043;
+}
+
+.pack-option-button.selected {
+  color: #30171B;
+  border: solid 1px #30171B;
+}
+
+.pack-title, .pack-description, .pack-price {
+  font-family: "Gustavo";
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: inherit;
+  line-height: 1;
+}
+
+.pack-description, .pack-price {
+  font-weight: 400;
+  font-size: 0.8125rem;
+}
+
+.pack-price {
+  font-size: 0.9375rem;
+}
+
+.pack-price-former {
+  font-size: 0.6875rem;
+}
+
+.cart {
+  color: white;
+}
+.cart > * {
+  color: inherit;
+}
+
+.cart-sub-heading {
+  color: #816A6C;
+}
+
+.cart-table {
+  border-collapse: separate;
+  border-spacing: 1.5em;
+  margin-inline: auto;
+}
+.cart-table > * {
+  color: #EBE0D8;
+}
+.cart-table tr td {
+  line-height: 1.25;
+}
+
+.cart-text {
+  color: white;
+}
+
+/* Forward section first so the general styles are applied
+before the specific ones
+*/
+.section-heading {
+  font-family: "Tartuffo";
+  font-weight: 400;
+  font-size: 3.5rem;
+  color: #30171B;
+  line-height: 0.9;
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: linear-gradient(to bottom, rgb(255, 255, 255) 75%, rgba(255, 255, 255, 0));
+  width: 100%;
+  height: 5em;
+  padding-inline: 1.5rem;
+  background-color: transparent;
+}
+
+.hero-text-container {
+  max-width: -moz-max-content;
+  max-width: max-content;
+  margin-inline: auto;
+}
+.hero-text-container > * {
+  display: block;
+  max-width: -moz-fit-content;
+  max-width: fit-content;
+  margin-inline: auto;
+}
+
+.site-name {
+  font-size: 1.6875rem;
+}
+
+.site-heading {
+  color: #5D4043;
+  font-size: 2.5rem;
+  text-align: center;
+  max-width: 8.275em;
+}
+
+.highlight-box {
+  font-family: "Gustavo";
+  font-weight: 500;
+  font-size: 0.9375rem;
+  color: #5D4043;
+  line-height: 1;
+  border: solid 1px #5D4043;
+  padding: 0.5em;
+}
+
+.footer {
+  background-color: #30171B;
+  background-image: url("../../assets/images/background/footer-background.svg");
+  background-position: left bottom;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+.terms-conditions {
+  font-weight: 400;
+  font-size: 0.5625rem;
+  color: #816A6C;
+  line-height: 1.3;
+}
+
+.social-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0;
+  width: min(100%, 11.25rem);
+}
+
+.footer-brand {
+  font-weight: 400;
+  font-size: 2.65625rem;
+  color: #816A6C;
+  line-height: 1.5129411765;
+}
+
+.copyright-text, .contributors {
+  font-weight: 400;
+  font-size: 0.8125rem;
+  color: #816A6C;
+  line-height: 1;
+}
+
+.bold {
+  font-weight: 700;
+  color: #5D4043;
+}
+
+.emphasis-brand {
+  font-family: "Tartuffo";
+  font-style: normal;
+  color: #30171B;
 }/*# sourceMappingURL=style.css.map */

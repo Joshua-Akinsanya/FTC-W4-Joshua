@@ -1,0 +1,28 @@
+@use "../abstracts/index" as *;
+
+.pack-option-button {
+  color: $primary-brown-3;
+  border: solid 1px $primary-brown-3;
+}
+.pack-option-button.selected {
+  color: $primary-brown-1;
+  border: solid 1px $primary-brown-1;
+}
+
+.pack-title {
+  @include typography($font: 'Gustavo',
+    $weight: 700, $size: rem(20px),
+    $color: inherit);
+}
+.pack-description {
+  @extend .pack-title;
+  font-weight: 400;
+  font-size: rem(13px);
+}
+.pack-price {
+  @extend .pack-description;
+  font-size: rem(15px);
+}
+.pack-price-former {
+  font-size: rem(11px);
+}

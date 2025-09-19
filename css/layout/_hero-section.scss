@@ -1,0 +1,23 @@
+@use "../abstracts/index" as *;
+
+.hero-section {}
+
+.hero-text-container {
+  max-width: max-content;
+  margin-inline: auto;
+  & > * {
+    display: block;
+    max-width: fit-content;
+    margin-inline: auto;
+  }
+}
+.site-name {
+  font-size: rem(27px);
+}
+
+.site-heading {
+  color: $primary-brown-3;
+  font-size: rem(40px);
+  text-align: center;
+  max-width: em(331px, 40px);
+}

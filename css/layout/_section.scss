@@ -1,0 +1,9 @@
+@use "../abstracts/index" as *;
+
+.section-heading {
+  @include typography($font: 'Tartuffo',
+    $size: rem(56px),
+    $weight: 400,
+    $color: $primary-brown-1,
+    $line: 0.9)
+}

@@ -1,0 +1,13 @@
+@function  rem($size: null , $base: 16px) {
+  @if $size == null {
+    @error "No size specified for rem";
+  }
+  @return calc($size / $base * 1rem);
+}
+
+@function  em($size: null , $base: 16px) {
+  @if $size == null {
+    @error "No size specified for rem";
+  }
+  @return calc($size / $base * 1em);
+}

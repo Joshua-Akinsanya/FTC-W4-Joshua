@@ -1,0 +1,31 @@
+@use "../abstracts/index" as *;
+
+body {
+  font-family: 'Gustavo', 'Arial', 'Times New Roman';
+}
+
+h1 {
+  @include typography($font: 'Tartuffo',
+    $weight: 400,
+    $color: $primary-brown-3,
+    $size: rem(32px),
+    $line: 0.9)
+}
+
+h2, h3, h4, h5, h6 {
+  @extend h1;
+  color: $primary-brown-1;
+}
+
+p, a {
+  @include typography($weight: 400,
+    $size: rem(15px),
+    $color: $primary-brown-4,
+    $line: 1.7);
+}
+
+a {
+  text-decoration: none;
+  font-weight: 500;
+  font-size: rem(15px);
+}

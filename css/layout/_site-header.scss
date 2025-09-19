@@ -1,0 +1,13 @@
+@use "../abstracts/index" as *;
+
+.site-header {
+  @include flex($justify: space-between);
+  @include position(sticky, $top: 0, $zindex: 1000);
+  background: linear-gradient(to bottom, 
+    rgba(255,255,255,1) 75%,
+    rgba(255,255,255,0) );
+  width: 100%;
+  height: em(80px);
+  padding-inline: rem(24px);
+  background-color: transparent;
+}

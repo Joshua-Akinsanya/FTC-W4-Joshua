@@ -1,0 +1,8 @@
+/* Forward section first so the general styles are applied
+before the specific ones
+*/
+@forward "section";
+@forward "site-header";
+@forward "hero-section";
+@forward "collab-section";
+@forward "footer";

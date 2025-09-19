@@ -1,0 +1,9 @@
+@use "../abstracts/index" as *;
+
+.highlight-box {
+  @include typography($font: 'Gustavo',
+    $weight: 500, $size: rem(15px),
+    $color: $primary-brown-3);
+  border: solid 1px $primary-brown-3;
+  padding: em(8px);
+}

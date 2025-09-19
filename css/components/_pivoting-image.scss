@@ -1,0 +1,12 @@
+@use "../abstracts/index" as *;
+
+.pivoting-image {
+  transform: rotate(15deg);
+  transition: transform 1s ease;
+  
+  &:hover {
+    transform: rotate(45deg);
+  }
+}
+
+// cubic-bezier(0.42, 0, 0.03, 0.99)

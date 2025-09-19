@@ -1,0 +1,24 @@
+@use "../abstracts/index" as *;
+
+.client-picture {
+  width: rem(176px);
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.client-name {
+  @include typography($font: 'Tartuffo',
+    $weight: 400, $size: rem(20px),
+    $color: $primary-brown-1, $line: 0.9);
+}
+
+.client-profession {
+  @include typography($font: 'Gustavo',
+    $weight: 500, $size: rem(14px),
+    $color: $primary-brown-1);
+
+  .social-icon {
+    width: em(16px, 14px);
+  }
+}

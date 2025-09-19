@@ -1,0 +1,27 @@
+@use "../abstracts/index" as *;
+
+.cart {
+  color: white;
+  & > * {
+    color: inherit;
+  }
+}
+
+.cart-sub-heading {
+  color: $primary-brown-4;
+}
+.cart-table {
+	border-collapse: separate;
+  border-spacing: em(24px);
+  margin-inline: auto;
+
+	& > * {
+		color: $bg-3;
+	}
+  tr td {
+    line-height: 1.25;
+  }
+}
+.cart-text {
+  color: white;
+}

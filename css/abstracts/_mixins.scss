@@ -1,0 +1,60 @@
+@use "breakpoints" as *;
+@use "sass:map";
+
+@mixin typography($font: null, $weight: 400, $size: 1rem, $color: inherit, $line: 1) {
+    @if $font != null {
+        font-family: $font;
+    }
+    font-weight: $weight;
+    font-size: $size;
+    color: $color;
+    line-height: $line;
+}
+
+@mixin flex($direct: row, $justify: center, $align: center, $gap: 0) {
+  display: flex;
+  justify-content: $justify;
+  align-items: $align;
+  gap: $gap;
+}
+
+@mixin grid($columns: 1fr, $rows: auto, $gap: 1em, $place: null) {
+  display: grid;
+  grid-template-columns: $columns;
+  grid-template-rows: $rows;
+  gap: $gap;
+  @if $place {
+    place-items: $place;
+  }
+}
+
+@mixin position($position: relative, $top: null, $bottom: null, $left: null, $right: null, $zindex: null) {
+  position: $position;
+  @if $top != null {
+    top: $top;
+  }
+  @if $bottom != null {
+    bottom: $top;
+  }
+  @if $left != null {
+    left: $top;
+  }
+  @if $right != null {
+    right: $top;
+  }
+  @if $zindex != null {
+    z-index: $zindex;
+  }
+}
+
+@mixin responsive($size) {
+  $breakpoint: map.get($breakpoints, $size);
+  @if $breakpoint {
+    @media (min-width: $breakpoint) {
+      @content;
+    }
+  }
+  @else {
+    @error "Invalid size specified. Check abstracts/breakpoints.scss for valid keys"
+  }
+}

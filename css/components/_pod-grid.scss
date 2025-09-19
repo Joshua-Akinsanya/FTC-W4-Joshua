@@ -1,0 +1,11 @@
+@use "../abstracts/index" as *;
+
+.pod-grid {
+  @include grid(repeat(4, 1fr), $gap: 1rem, $place: center);
+}
+.pod-image {
+  transition: transform 0.1s ease-out;
+  &:hover {
+    transform: translateY(rem(-30px));
+  }
+}

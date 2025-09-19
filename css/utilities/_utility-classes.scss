@@ -1,0 +1,12 @@
+@use "../abstracts/index" as *;
+
+.bold {
+  font-weight: 700;
+  color: $primary-brown-3;
+}
+
+.emphasis-brand {
+  font-family: 'Tartuffo';
+  font-style: normal;
+  color: $primary-brown-1;
+}

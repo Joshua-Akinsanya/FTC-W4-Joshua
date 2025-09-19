@@ -1,0 +1,15 @@
+@use "../abstracts/index" as *;
+
+.primary-button {
+  @include typography($weight: 500,
+    $size: rem(15px),
+    $color: $secondary-white-2);
+  background-color: $primary-brown-3;
+  align-content: center;
+  padding: em(16px) em(24px);
+  transition: background 0.3s ease;
+
+  &:hover {
+    background-color: $primary-brown-2;
+  }
+}

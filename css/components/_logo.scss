@@ -1,0 +1,13 @@
+@use "../abstracts/index" as *;
+
+.header-logo {
+  height: rem(32px);
+  width: rem(32px);
+}
+
+.logo-as-text {
+  width: min(100%, rem(189px));
+  aspect-ratio: 9;
+  display: block;
+  margin: auto;
+}
